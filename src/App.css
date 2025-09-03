@@ -1,0 +1,54 @@
+/* Base cosmic background for the whole site */
+body, html, #root, .App {
+  margin: 0;
+  padding: 0;
+  font-family: 'Poppins', sans-serif;
+  scroll-behavior: smooth;
+  background: #0b0f2c;
+  color: #fff;
+  overflow-x: hidden;
+}
+
+/* Cosmic canvas effect */
+.cosmic-bg {
+  position: fixed;
+  top:0; left:0;
+  width: 100vw;
+  height: 100vh;
+  background: radial-gradient(circle at 20% 20%, #0b0f2c, #02021a);
+  z-index: -1;
+  overflow: hidden;
+}
+
+/* Smooth scroll animations for reveal */
+.reveal {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: all 0.8s ease;
+}
+
+.reveal.active {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Universal container */
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+/* Links/buttons hover */
+a, button {
+  cursor: pointer;
+}
+
+/* Optional: Floating cosmic decorations */
+.sparkle, .comet {
+  pointer-events: none;
+  position: absolute;
+  border-radius: 50%;
+  background: #fff;
+  opacity: 0.7;
+}
